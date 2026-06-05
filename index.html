@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Challenge Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="outer-box" id="mainBox">
+
+    <!-- YES / NO BUTTONS -->
+    <div id="buttons">
+        <div class="inner-box left" id="yesButton">YES</div>
+        <div class="inner-box right" id="noButton">NO</div>
+    </div>
+
+    <!-- PASSWORD GAME -->
+    <div id="message" style="display:none;">
+        <h2>Password Challenge</h2>
+
+        <div id="rulesList"></div>
+
+        <input type="text" id="passwordInput" placeholder="Enter password">
+        <button id="submitPassword">Submit</button>
+
+        <p id="feedback" style="margin-top:10px; font-weight:bold;"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

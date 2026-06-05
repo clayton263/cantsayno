@@ -1,0 +1,88 @@
+body {
+    background: #FFF9D2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.outer-box {
+    width: 450px;
+    min-height: 300px;
+    height: auto;
+    padding-bottom: 40px;
+    background: #FFEBCB;
+    border: 3px solid #8CC0EB;
+    border-radius: 25px;
+    position: relative;
+    padding-top: 40px;
+    text-align: center;
+}
+
+.inner-box {
+    width: 140px;
+    height: 60px;
+    background: #BFDDf0;
+    border: 3px solid #8CC0EB;
+    border-radius: 15px;
+    position: absolute;
+    bottom: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+
+    transition: transform 0.2s, background 0.2s;
+}
+
+/* YES button */
+.left {
+    left: 40px;
+}
+
+/* NO button */
+.right {
+    right: 40px;
+    cursor: pointer;
+}
+
+/* Hover effect */
+.inner-box:hover {
+    background: #8CC0EB;
+    transform: scale(1.1);
+}
+
+/* Password game text */
+#message {
+    font-size: 20px;
+    color: #8CC0EB;
+    font-weight: bold;
+}
+
+#passwordInput {
+    padding: 8px;
+    font-size: 16px;
+    border: 2px solid #8CC0EB;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+#submitPassword {
+    padding: 8px;
+    font-size: 16px;
+    background: #8CC0EB;
+    border: 2px solid #8CC0EB;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#submitPassword:hover {
+    background: #8CC0EB;
+    transform: scale(1.05);
+}
